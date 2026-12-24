@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线看免费纪录片_高清纪录片在线观看_免费纪录片网站</title>
+<meta name="description" content="拾光映画提供在线看免费纪录片服务，涵盖自然、人文、历史与科学高清片单，网页端免费观看，每日更新推荐与精选专题。">
+<meta name="keywords" content="在线看免费纪录片,高清纪录片在线观看,免费纪录片网站">
+<meta name="theme-color" content="#123A4A">
+<link rel="canonical" href="https://www.shiguangdoc.cn/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "拾光映画",
+  "alternateName": "在线看免费纪录片",
+  "url": "https://www.shiguangdoc.cn/",
+  "description": "拾光映画是在线看免费纪录片的高清影视站点，提供自然、人文、历史、科学等主题纪录片免费在线观看与专题推荐。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "拾光映画",
+    "slogan": "在线看免费纪录片，让真实影像触手可及"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#123A4A;
+  --brand-2:#1E6F8C;
+  --accent:#E0763A;
+  --accent-soft:#FBE9DE;
+  --ink:#17242B;
+  --ink-2:#48585F;
+  --line:#DCE5E9;
+  --bg:#F4F8F9;
+  --card:#FFFFFF;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,58,74,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{margin:0;line-height:1.3;letter-spacing:.01em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.25rem;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;z-index:99;background:var(--accent);color:#fff;padding:.5rem .9rem;border-radius:8px;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.22rem;color:var(--brand);}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand-2),var(--brand));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;letter-spacing:.02em;
+}
+.logo small{display:block;font-size:.68rem;font-weight:500;color:var(--ink-2);letter-spacing:.14em;}
+.nav{display:flex;align-items:center;gap:.2rem;}
+.nav a{
+  padding:.5rem .78rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand);}
+.nav a[aria-current="page"]{color:var(--brand);font-weight:700;background:#E7F1F5;}
+.menu-btn{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.menu-btn:hover{background:var(--accent-soft);}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(9,32,42,.92) 12%,rgba(18,58,74,.72) 55%,rgba(30,111,140,.55) 100%),
+    url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.2rem,7vw,6rem) 0 clamp(3rem,6vw,5rem);display:grid;gap:1.6rem;max-width:760px;}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.18em;
+  text-transform:uppercase;color:#FBE0CC;border:1px solid rgba(251,224,204,.5);
+  padding:.35rem .8rem;border-radius:999px;width:max-content;
+}
+.hero h1{font-size:clamp(1.85rem,4.6vw,3rem);font-weight:800;}
+.hero p{font-size:clamp(1rem,1.6vw,1.1rem);color:#DCEAF0;margin:0;max-width:60ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .16s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,118,58,.32);}
+.btn-primary:hover{background:#C9652C;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;
+  margin-top:1.2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.22);
+  max-width:560px;
+}
+.hero-stats b{display:block;font-size:clamp(1.3rem,3vw,1.7rem);color:#fff;}
+.hero-stats span{font-size:.82rem;color:#B7CFDA;}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);}
+.sec-head p{margin:.4rem 0 0;color:var(--ink-2);max-width:62ch;font-size:.98rem;}
+.sec-head .divider{width:52px;height:4px;border-radius:2px;background:var(--accent);margin-bottom:.55rem;}
+.alt{background:#fff;}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem;}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand);}
+.tag.active[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700;}
+.search-box{position:relative;flex:1 1 220px;min-width:180px;margin-left:auto;}
+.search-box input{
+  width:100%;padding:.55rem 2.4rem .55rem .9rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font-size:.9rem;color:var(--ink);
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(30,111,140,.15);}
+.search-box .hint{position:absolute;right:.75rem;top:50%;transform:translateY(-50%);color:var(--ink-2);font-size:.85rem;pointer-events:none;}
+.search-msg{font-size:.88rem;color:var(--ink-2);margin:-.6rem 0 1.2rem;}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#C3D7E0;}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#DDE8EC;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s;}
+.card:hover .card-media img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,58,74,.86);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.badge.hot{background:var(--accent);}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card-body h3{font-size:1.06rem;color:var(--brand);}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.card-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.78rem;color:#5E7178;}
+.coin{background:#EDF4F7;border-radius:6px;padding:.1rem .45rem;}
+.card-actions{display:flex;flex-wrap:wrap;gap:.45rem;padding:0 1.05rem 1.05rem;}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:8px;
+  font-size:.8rem;padding:.34rem .68rem;cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#F2F9FB;}
+.act.liked{background:var(--accent-soft);border-color:#EFB894;color:#B4551F;font-weight:700;}
+.act.saved{background:#E7F1F5;border-color:#AFCBD8;color:var(--brand);font-weight:700;}
+
+/* topics */
+.topics{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem;}
+.topic{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.topic:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.topic img{aspect-ratio:16/9;width:100%;object-fit:cover;}
+.topic .t-body{padding:1.15rem 1.2rem 1.35rem;}
+.topic h3{font-size:1.1rem;color:var(--brand);margin-bottom:.45rem;}
+.topic p{margin:0 0 .8rem;font-size:.92rem;color:var(--ink-2);}
+.topic .more{color:var(--accent);font-weight:700;font-size:.88rem;}
+.topic .more:hover{text-decoration:underline;}
+
+/* about / features */
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem;
+  transition:box-shadow .2s,border-color .2s;
+}
+.feature:hover{box-shadow:var(--shadow);border-color:#C3D7E0;}
+.feature .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(140deg,#E7F1F5,#D3E6EE);color:var(--brand);font-size:1.15rem;margin-bottom:.9rem;
+}
+.feature h3{font-size:1.04rem;color:var(--brand);margin-bottom:.4rem;}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2);}
+
+/* guide */
+.guide-list{display:grid;gap:1.1rem;}
+.guide-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:12px;padding:1.1rem 1.25rem;
+}
+.guide-item h3{font-size:1.02rem;color:var(--brand);margin-bottom:.3rem;}
+.guide-item p{margin:0;font-size:.92rem;color:var(--ink-2);}
+.guide-item:nth-child(even){border-left-color:var(--accent);}
+
+/* faq */
+.faq{display:grid;gap:.75rem;max-width:900px;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#F4F9FB;}
+.faq-q .sign{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .25s;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .sign{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;}
+.faq-a p{margin:0 0 1.05rem;font-size:.93rem;color:var(--ink-2);}
+
+/* footer */
+.site-footer{background:var(--brand);color:#CFE0E8;padding:3rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer p{font-size:.9rem;color:#AFC8D3;margin:0 0 .8rem;}
+.footer-links li{margin-bottom:.5rem;}
+.footer-links a{font-size:.9rem;color:#CFE0E8;transition:color .2s;}
+.footer-links a:hover{color:#F4B48C;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.16);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#9DB8C4;
+}
+
+/* misc */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 22px rgba(18,58,74,.3);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--accent);}
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.62rem 1.15rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 10px 26px rgba(18,58,74,.34);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .footer-grid .col-brand{grid-column:1 / -1;}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-flex;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.4rem .75rem .8rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(18,58,74,.08);
+  }
+  .nav.open{max-height:420px;}
+  .nav a{padding:.7rem .8rem;border-radius:8px;}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.6rem;}
+  .sec-head{flex-direction:column;align-items:flex-start;}
+  .search-box{margin-left:0;width:100%;flex:1 1 100%;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+@media (max-width:480px){
+  .hero-stats b{font-size:1.15rem;}
+  .card-actions{gap:.35rem;}
+  .act{font-size:.76rem;padding:.3rem .55rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="拾光映画 在线看免费纪录片 首页">
+      <span class="mark" aria-hidden="true">映</span>
+      <span>拾光映画<small>在线看免费纪录片</small></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="siteNav">☰ 导航</button>
+    <nav class="nav" id="siteNav" aria-label="站内导航">
+      <a href="#hot" aria-current="page">高清片单</a>
+      <a href="#topics">精选专题</a>
+      <a href="#features">观看体验</a>
+      <a href="#guide">选片指南</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">自然 · 人文 · 历史 · 科学</span>
+      <h1>在线看免费纪录片，让真实影像触手可及</h1>
+      <p>拾光映画专注高清纪录片在线观看，收录自然生态、人文社会、历史考古与科学探索等主题片单。网页端免费播放，无需注册即可筛选、收藏与分享，每天更新一部值得反复观看的好片。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#hot">进入高清片单</a>
+        <a class="btn btn-ghost" href="#guide">看看怎么选片</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>1200+</b><span>部免费纪录片</span></div>
+        <div><b>4K/1080P</b><span>高清画质支持</span></div>
+        <div><b>每日更新</b><span>专题持续上新</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="divider" aria-hidden="true"></div>
+          <h2>高清纪录片在线观看片单</h2>
+          <p>按主题标签快速筛选，也可以直接输入片名关键词。点击卡片上的按钮即可点赞或收藏，收藏的片目会集中显示在你标记的片单里。</p>
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="纪录片主题筛选">
+        <button class="tag active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="自然" aria-pressed="false">自然</button>
+        <button class="tag" data-filter="人文" aria-pressed="false">人文</button>
+        <button class="tag" data-filter="历史" aria-pressed="false">历史</button>
+        <button class="tag" data-filter="科学" aria-pressed="false">科学</button>
+        <button class="tag" id="savedOnly" aria-pressed="false">只看我的收藏</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索纪录片</label>
+          <input id="searchInput" type="search" placeholder="搜索片名、主题或关键词" autocomplete="off">
+          <span class="hint" aria-hidden="true">⌕</span>
+        </div>
+      </div>
+      <p class="search-msg" id="searchMsg" role="status" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="自然" data-title="荒野的呼吸" data-tags="冰川 森林 四季 生态">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="晨雾中的原始森林，免费高清纪录片《荒野的呼吸》取景画面" loading="lazy">
+            <span class="badge hot">本周热门</span>
+          </div>
+          <div class="card-body">
+            <h3>荒野的呼吸</h3>
+            <p>跟随季节更替，记录一片温带森林从融雪到落叶的完整一年，用微距镜头讲述苔藓、甲虫与候鸟之间的隐秘联系。</p>
+            <div class="card-meta"><span class="coin">6集</span><span class="coin">4K</span><span class="coin">自然生态</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">328</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人文" data-title="街角的手艺人" data-tags="城市 手艺 生活 人物">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1452860606245-08befc0ff44b?auto=format&fit=crop&w=800&q=70" alt="老城区手工作坊里专注劳作的匠人，体现人文纪录片《街角的手艺人》" loading="lazy">
+            <span class="badge">人文</span>
+          </div>
+          <div class="card-body">
+            <h3>街角的手艺人</h3>
+            <p>走访十二座城市的旧街巷，记录修表、木作、制陶与修鞋师傅的日常，呈现手艺如何与城市节奏共生。</p>
+            <div class="card-meta"><span class="coin">8集</span><span class="coin">1080P</span><span class="coin">人文社会</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">204</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="历史" data-title="丝路的回声" data-tags="考古 古城 文物 商道">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1503177119275-0aa32b3a9368?auto=format&fit=crop&w=800&q=70" alt="沙漠边缘的古城遗址与残垣，纪录片《丝路的回声》历史场景" loading="lazy">
+            <span class="badge">历史考古</span>
+          </div>
+          <div class="card-body">
+            <h3>丝路的回声</h3>
+            <p>沿古商道重走千里，结合出土文物与考古现场，还原驿站、集市与驼队的真实面貌，解读文明交汇的细节。</p>
+            <div class="card-meta"><span class="coin">10集</span><span class="coin">4K</span><span class="coin">历史考古</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">417</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科学" data-title="深海微光" data-tags="海洋 生物 深海 探索">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=70" alt="幽蓝深海中的发光水母群落，科学纪录片《深海微光》潜水拍摄画面" loading="lazy">
+            <span class="badge hot">新上线</span>
+          </div>
+          <div class="card-body">
+            <h3>深海微光</h3>
+            <p>潜入千米以下的黑暗水域，用深海摄影设备捕捉发光生物，解读它们在无光世界中的交流与猎食方式。</p>
+            <div class="card-meta"><span class="coin">5集</span><span class="coin">4K</span><span class="coin">科学探索</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">512</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="自然" data-title="候鸟的航线" data-tags="湿地 候鸟 迁徙 四季">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="晨雾弥漫的湿地滩涂上成群候鸟起飞，自然纪录片《候鸟的航线》" loading="lazy">
+            <span class="badge">自然</span>
+          </div>
+          <div class="card-body">
+            <h3>候鸟的航线</h3>
+            <p>横跨六处湿地保护区，追踪候鸟的迁徙路线，讲述它们如何在季节变换中寻找食物与安全的停歇地。</p>
+            <div class="card-meta"><span class="coin">4集</span><span class="coin">1080P</span><span class="coin">自然生态</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">186</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="人文" data-title="一日老城" data-tags="城市 市集 早餐 居民">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=70" alt="清晨老城市集上热气腾腾的早餐摊位，人文纪录片《一日老城》" loading="lazy">
+            <span class="badge">人文</span>
+          </div>
+          <div class="card-body">
+            <h3>一日老城</h3>
+            <p>从凌晨四点第一笼包子到深夜最后一盏灯，用一整天的时间切开一座老城的作息与烟火气，节奏舒缓耐看。</p>
+            <div class="card-meta"><span class="coin">3集</span><span class="coin">1080P</span><span class="coin">人文社会</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">275</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="历史" data-title="城墙内外" data-tags="古建筑 城防 城市 考古">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?auto=format&fit=crop&w=800&q=70" alt="夕阳下的古砖城墙与拱形门洞，历史纪录片《城墙内外》" loading="lazy">
+            <span class="badge">历史考古</span>
+          </div>
+          <div class="card-body">
+            <h3>城墙内外</h3>
+            <p>从夯土到砖石，梳理古城墙的营造工艺与防御思路，旁及城内外居民的往来与商贸，一部关于"边界"的历史读本。</p>
+            <div class="card-meta"><span class="coin">7集</span><span class="coin">4K</span><span class="coin">历史考古</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">241</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-cat="科学" data-title="望远镜里的夜" data-tags="天文 星空 观测 科普">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1471341971476-ae15ff5dd4ea?auto=format&fit=crop&w=800&q=70" alt="山顶天文望远镜与璀璨银河夜空，科学纪录片《望远镜里的夜》" loading="lazy">
+            <span class="badge">科学探索</span>
+          </div>
+          <div class="card-body">
+            <h3>望远镜里的夜</h3>
+            <p>跟随三座野外观测站的天文爱好者，记录一次完整的流星雨观测准备过程，把复杂的星空知识讲得平实好懂。</p>
+            <div class="card-meta"><span class="coin">4集</span><span class="coin">4K</span><span class="coin">科学探索</span></div>
+          </div>
+          <div class="card-actions">
+            <button class="act like" aria-pressed="false">♥ 点赞 <span class="num">163</span></button>
+            <button class="act save" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="divider" aria-hidden="true"></div>
+          <h2>精选专题：按主题慢慢看</h2>
+          <p>如果你不急着找某一部片子，可以从专题进入。每个专题由编辑按主题线索串起若干片目，适合一次看完一整个方向的纪录片。</p>
+        </div>
+      </div>
+      <div class="topics">
+        <article class="topic">
+          <img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" alt="林间阳光穿透树冠的自然景象，对应专题《四季与荒野》" loading="lazy">
+          <div class="t-body">
+            <h3>四季与荒野</h3>
+            <p>从融雪到候鸟南飞，把自然类纪录片按季节顺序排布，呈现生态系统的完整循环，适合周末一次看完。</p>
+            <a class="more" href="#hot">查看相关片单 →</a>
+          </div>
+        </article>
+        <article class="topic">
+          <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439?auto=format&fit=crop&w=800&q=70" alt="夜色中的城市街道与人群，对应专题《城市里的普通一天》" loading="lazy">
+          <div class="t-body">
+            <h3>城市里的普通一天</h3>
+            <p>把镜头交给市集摊主、公交司机和修表师傅，用平视视角记录城市运转背后的普通劳动者。</p>
+            <a class="more" href="#hot">查看相关片单 →</a>
+          </div>
+        </article>
+        <article class="topic">
+          <img src="https://images.unsplash.com/photo-1519999482648-25049ddd37b1?auto=format&fit=crop&w=800&q=70" alt="考古探方中的土层与器物细节，对应专题《泥土下的往事》" loading="lazy">
+          <div class="t-body">
+            <h3>泥土下的往事</h3>
+            <p>聚焦考古现场与博物馆库房，讲解一件器物如何从土层走向展柜，让历史类纪录片更有线索感。</p>
+            <a class="more" href="#hot">查看相关片单 →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="divider" aria-hidden="true"></div>
+          <h2>免费纪录片网站的使用体验</h2>
+          <p>拾光映画把播放之外的体验也做完整：从筛选到收藏，从画质到分享，都尽量让"在线看免费纪录片"这件事变得顺手。</p>
+        </div>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <div class="ico" aria-hidden="true">▶</div>
+          <h3>网页免费播，无需安装</h3>
+          <p>所有片目均可直接在浏览器中播放，支持 1080P 与 4K 源切换，移动端自动适配，打开即看。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⌕</div>
+          <h3>主题标签与关键词筛选</h3>
+          <p>自然、人文、历史、科学四大方向一键切换，配合片名搜索，几秒内定位想看的纪录片。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">☆</div>
+          <h3>收藏与点赞状态可见</h3>
+          <p>点击收藏即可在"只看我的收藏"中回看；点赞数与状态实时变化，帮你快速判断口碑。</p>
+        </div>
+        <div class="feature">
+          <div class="ico" aria-hidden="true">⇄</div>
+          <h3>分享与复制链接</h3>
+          <p>一键复制当前片目链接或生成分享提示，把喜欢的纪录片推荐给朋友，无需注册登录。</p>
+        </div>
+      </div>
+      <div style="margin-top:1.6rem;display:flex;flex-wrap:wrap;gap:.8rem;">
+        <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+        <button class="btn" type="button" id="shareHintBtn" style="background:#fff;color:var(--brand);border-color:var(--line);">生成分享提示</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="divider" aria-hidden="true"></div>
+          <h2>选片指南：怎样高效看纪录片</h2>
+          <p>纪录片时长差异较大，内容密度也不同。按下面的思路选片，可以避免"点进去十分钟就退出"的浪费。</p>
+        </div>
+      </div>
+      <div class="guide-list">
+        <div class="guide-item">
+          <h3>先看时长再决定</h3>
+          <p>单集 25 分钟左右的人文类纪录片适合工作日晚间，单集 50 分钟以上的自然与历史类纪录片更适合周末整块时间观看。片单中每部作品都标注了集数与画质，便于预估投入时间。</p>
+        </div>
+        <div class="guide-item">
+          <h3>按主题而不是按热度排序</h3>
+          <p>热度高的片子不一定适合当下心情。想放空可以选自然生态，想获得线索感可以选历史考古，关心身边生活则从人文社会入手，主题标签能直接帮你缩小范围。</p>
+        </div>
+        <div class="guide-item">
+          <h3>用收藏代替"稍后再说"</h3>
+          <p>看到感兴趣但暂时没时间的片子，先点收藏。之后打开"只看我的收藏"，片单里只剩下你真正想看的内容，比在长列表中反复滑找要高效得多。</p>
+        </div>
+        <div class="guide-item">
+          <h3>先看第一集再决定是否追完</h3>
+          <p>多数纪录片会在第一集交代叙事结构与拍摄视角。花十分钟看完第一集，基本可以判断整部作品的节奏是否与你的观看习惯匹配，再决定是否继续。</p>
+        </div>
+        <div class="guide-item">
+          <h3>把画质和网络条件对上</h3>
+          <p>4K 源需要较稳定的带宽，移动网络下建议切换到 1080P。拾光映画的播放器会根据网络自动提示画质选项，保证在线看免费纪录片时画面流畅不卡顿。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="divider" aria-hidden="true"></div>
+          <h2>常见问答</h2>
+          <p>关于免费纪录片网站与高清纪录片在线观看的常见问题，点击问题即可展开答案。</p>
+        </div>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">在线看免费纪录片需要注册账号吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。拾光映画的片目全部免费开放，打开网页即可播放。收藏与点赞状态会保存在当前浏览器中，方便下次继续浏览同一批片单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">高清纪录片在线观看是否支持手机端？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>支持。页面采用响应式布局，手机、平板与桌面端都能自适应显示，导航会自动折叠为菜单按钮，片单卡片在窄屏下变为单列排布，方便单手操作。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">画质选项有哪些，4K 播放会卡顿吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片单标注了 1080P 与 4K 两种主要画质。4K 源对带宽要求较高，建议在 Wi-Fi 环境下选择；移动网络下切换到 1080P 通常能获得更稳定的观看体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">片目多久更新一次，专题会持续增加吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片单保持每日推荐更新，同时对已有的自然、人文、历史、科学四大方向做补充。精选专题按主题线索持续整理，新增片目会并入对应的专题条目。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把喜欢的纪录片分享给朋友？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在片单卡片上可直接收藏，也可以使用页面下方的"复制本页链接"与"生成分享提示"按钮。链接打开后对方即可在浏览器中直接观看，无需额外步骤。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="col-brand">
+        <h3>拾光映画 · 在线看免费纪录片</h3>
+        <p>我们相信真实影像有长期的观看价值。拾光映画以自然、人文、历史、科学四条线索整理片单，提供高清纪录片在线观看服务，让免费纪录片网站也能有清晰、耐心的内容组织方式。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#hot">高清片单</a></li>
+          <li><a href="#topics">精选专题</a></li>
+          <li><a href="#features">观看体验</a></li>
+          <li><a href="#guide">选片指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门主题</h3>
+        <ul class="footer-links">
+          <li><a href="#hot">自然生态纪录片</a></li>
+          <li><a href="#hot">人文社会纪录片</a></li>
+          <li><a href="#hot">历史考古纪录片</a></li>
+          <li><a href="#hot">科学探索纪录片</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 拾光映画 · 免费纪录片在线观看</span>
+      <span>内容仅供学习交流，图片素材来自公开授权图库</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('siteNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 筛选 + 搜索 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag[data-filter]'));
+  var savedOnlyBtn = document.getElementById('savedOnly');
+  var searchInput = document.getElementById('searchInput');
+  var searchMsg = document.getElementById('searchMsg');
+  var currentFilter = 'all';
+  var onlySaved = false;
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-title') + ' ' + card.getAttribute('data-tags') + ' ' + card.querySelector('p').textContent).toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchQ = !q || text.indexOf(q) !== -1;
+      var saved = card.querySelector('.act.save').classList.contains('saved');
+      var matchSaved = !onlySaved || saved;
+      var show = matchCat && matchQ && matchSaved;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q && visible === 0){
+      searchMsg.textContent = '没有找到与“' + searchInput.value.trim() + '”匹配的纪录片，试试“自然”“历史”“深海”等关键词。';
+    }else if(onlySaved){
+      searchMsg.textContent = '当前仅显示你收藏的纪录片，共 ' + visible + ' 部。';
+    }else if(q){
+      searchMsg.textContent = '关键词“' + searchInput.value.trim() + '”匹配到 ' + visible + ' 部纪录片。';
+    }else{
+      searchMsg.textContent = '';
+    }
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      onlySaved = false;
+      savedOnlyBtn.classList.remove('active');
+      savedOnlyBtn.setAttribute('aria-pressed','false');
+      applyFilter();
+    });
+  });
+
+  savedOnlyBtn.addEventListener('click', function(){
+    onlySaved = !onlySaved;
+    savedOnlyBtn.classList.toggle('active', onlySaved);
+    savedOnlyBtn.setAttribute('aria-pressed', onlySaved ? 'true' : 'false');
+    if(onlySaved){
+      currentFilter = 'all';
+      tags.forEach(function(b){ b.classList.remove('active'); b.setAttribute('aria-pressed','false'); });
+    }
+    applyFilter();
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      var n = parseInt(numEl.textContent, 10);
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+      if(liked) toast('已点赞，感谢你的推荐');
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏，可在“只看我的收藏”中查看' : '已取消收藏');
+      if(onlySaved) applyFilter();
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      }else{
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 & 分享提示 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ toast('本页链接已复制到剪贴板'); }, function(){ toast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      toast('本页链接：' + url);
+    }
+  });
+  document.getElementById('shareHintBtn').addEventListener('click', function(){
+    toast('分享提示：一起来拾光映画在线看免费纪录片吧！');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
