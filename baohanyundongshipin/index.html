@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暴汗运动视频_高强度燃脂跟练_居家暴汗运动视频合集</title>
+<meta name="description" content="暴汗运动视频专注高强度燃脂跟练，提供居家无器械暴汗运动视频、HIIT间歇训练、塑形挑战与新手计划，帮助运动者在有限时间高效出汗。">
+<meta name="keywords" content="暴汗运动视频,燃脂跟练,居家健身视频,HIIT训练,暴汗运动">
+<meta name="theme-color" content="#123a5c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f6b6b;
+  --brand-dark:#0a4f52;
+  --brand-light:#e3f2f1;
+  --accent:#f0783c;
+  --accent-soft:#fdeee4;
+  --ink:#16232b;
+  --ink-2:#3d4d57;
+  --muted:#6b7c87;
+  --line:#dbe4e7;
+  --bg:#f5f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(16,54,63,.08);
+  --shadow-hover:0 16px 38px rgba(16,54,63,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-size:clamp(1.05rem,1rem + .5vw,1.35rem);
+  font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.62em;height:.62em;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:inline-block;flex:0 0 auto;
+}
+.nav-desktop{display:none;gap:.35rem;align-items:center}
+.nav-desktop a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;
+  transition:background .18s ease,color .18s ease;
+}
+.nav-desktop a:hover,.nav-desktop a:focus-visible{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;gap:5px;padding:.6rem;border-radius:10px;
+  border:1px solid var(--line);background:#fff;
+}
+.nav-toggle span{width:22px;height:2px;background:var(--brand-dark);border-radius:2px;transition:transform .2s ease,opacity .2s ease}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav-mobile{
+  display:none;flex-direction:column;gap:.2rem;
+  padding:.4rem 0 1rem;border-top:1px solid var(--line);
+}
+.nav-mobile.open{display:flex}
+.nav-mobile a{padding:.7rem .6rem;border-radius:10px;color:var(--ink-2)}
+.nav-mobile a:hover{background:var(--brand-light);color:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0a3c46 0%,#0f6b6b 52%,#1c8a7a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(700px 320px at 88% 12%,rgba(240,120,60,.35),transparent 70%),
+    radial-gradient(520px 280px at 8% 92%,rgba(255,255,255,.14),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1fr;gap:2rem;
+  padding:clamp(2.2rem,5vw,4rem) 0 clamp(2.4rem,5vw,4rem);
+  align-items:center;
+}
+.hero .tag{
+  display:inline-block;font-size:.82rem;letter-spacing:.16em;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.75rem,1.2rem + 2.6vw,3rem);
+  line-height:1.25;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#ffcfa8}
+.hero p.lead{
+  font-size:clamp(.98rem,.9rem + .35vw,1.12rem);
+  color:rgba(255,255,255,.91);max-width:44ch;margin:0 0 1.6rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .16s ease,box-shadow .16s ease,background .16s ease,color .16s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(240,120,60,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(240,120,60,.44)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-media{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.28);
+  border:1px solid rgba(255,255,255,.22);
+  aspect-ratio:16/11;background:#0a3c46;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover}
+.hero-stats{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;
+  padding-bottom:clamp(1.8rem,4vw,2.8rem);
+}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.75rem .8rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.05rem,.9rem + .7vw,1.45rem);color:#ffd7b8}
+.stat span{font-size:.8rem;color:rgba(255,255,255,.82)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.section-head{max-width:56ch;margin-bottom:1.9rem}
+.section-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.84rem;letter-spacing:.14em;
+  display:block;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.35rem,1.05rem + 1.2vw,2rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand-dark)}
+h3{font-size:clamp(1.05rem,.98rem + .4vw,1.22rem);margin:0 0 .5rem;color:var(--ink)}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.88rem;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active,.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .35rem .35rem 1rem;margin-left:auto;min-width:min(100%,250px);
+}
+.search-box input{
+  border:none;outline:none;background:transparent;padding:.35rem 0;font-size:.9rem;
+  width:100%;color:var(--ink);
+}
+.search-box button{
+  background:var(--brand-light);color:var(--brand-dark);border-radius:999px;
+  padding:.35rem .9rem;font-size:.84rem;font-weight:700;
+}
+.filter-hint{width:100%;font-size:.85rem;color:var(--muted)}
+
+/* cards grid */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d8dd}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dce7e9}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(10,60,70,.86);color:#fff;
+  font-size:.75rem;padding:.22rem .6rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-meta{font-size:.8rem;color:var(--muted);display:flex;gap:.7rem;flex-wrap:wrap}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;
+  padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.like-btn,.fav-btn{
+  display:inline-flex;align-items:center;gap:.35rem;font-size:.85rem;color:var(--ink-2);
+  padding:.32rem .7rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  transition:all .16s ease;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#b8541d}
+.fav-btn[aria-pressed="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+.copy-btn{
+  margin-left:auto;font-size:.82rem;color:var(--brand);border:1px solid var(--line);
+  padding:.32rem .7rem;border-radius:999px;background:#fff;transition:all .16s ease;
+}
+.copy-btn:hover{background:var(--brand-light)}
+.empty{
+  display:none;text-align:center;color:var(--muted);padding:2rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+.empty.show{display:block}
+
+/* benefits */
+.benefits{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.benefit-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.benefit{
+  padding:1.2rem 1.25rem;border-radius:var(--radius);background:var(--bg);
+  border:1px solid var(--line);transition:transform .2s ease,box-shadow .2s ease;
+}
+.benefit:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.benefit .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:2.2rem;height:2.2rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.benefit p{margin:0;color:var(--ink-2);font-size:.92rem}
+
+/* plan timeline */
+.plan-grid{display:grid;gap:1rem;grid-template-columns:1fr}
+.plan-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem 1.25rem;position:relative;overflow:hidden;
+}
+.plan-card::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:5px;
+  background:linear-gradient(180deg,var(--brand),var(--accent));
+}
+.plan-card h3{margin-bottom:.45rem}
+.plan-card ul{margin:.6rem 0 0;padding-left:1.1rem;color:var(--ink-2);font-size:.92rem}
+.plan-card li{margin-bottom:.3rem}
+
+/* FAQ */
+.faq{background:#fff;border-top:1px solid var(--line)}
+.faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;background:var(--bg)}
+.faq-q{
+  width:100%;text-align:left;padding:.95rem 1.1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.97rem;
+}
+.faq-q .arrow{transition:transform .2s ease;color:var(--accent);font-size:1.15rem;line-height:1}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.92rem;
+}
+.faq-a.open{max-height:420px;padding-bottom:1rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#0a3c46,#0f6b6b);
+  color:#fff;border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;gap:1.4rem;grid-template-columns:1fr;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.6rem}
+.cta p{color:rgba(255,255,255,.9);margin:0 0 1.2rem;max-width:52ch}
+.cta-form{display:flex;flex-wrap:wrap;gap:.6rem}
+.cta-form input{
+  flex:1 1 200px;padding:.7rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;outline:none;
+}
+.cta-form input::placeholder{color:rgba(255,255,255,.7)}
+.cta-form input:focus{border-color:#fff;background:rgba(255,255,255,.2)}
+.cta-msg{font-size:.88rem;color:#ffd7b8;min-height:1.2em}
+
+/* footer */
+footer{
+  background:#0d2a33;color:rgba(255,255,255,.78);padding:2.4rem 0 1.4rem;font-size:.9rem;
+}
+.foot-grid{display:grid;gap:1.6rem;grid-template-columns:1fr;margin-bottom:1.6rem}
+footer h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+footer a:hover{color:#ffcfa8;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.16);padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;
+  color:rgba(255,255,255,.6);
+}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+  box-shadow:var(--shadow-hover);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:all .25s ease;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand-dark)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#0d2a33;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;z-index:90;opacity:0;pointer-events:none;transition:all .28s ease;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (min-width:640px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .benefit-grid{grid-template-columns:repeat(2,1fr)}
+  .plan-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (min-width:768px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;gap:2.4rem}
+  .cta{grid-template-columns:1.1fr .9fr}
+  .foot-grid{grid-template-columns:repeat(3,1fr)}
+}
+@media (min-width:1024px){
+  .nav-desktop{display:flex}
+  .nav-toggle{display:none}
+  .nav-mobile{display:none !important}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .benefit-grid{grid-template-columns:repeat(3,1fr)}
+  .plan-grid{grid-template-columns:repeat(4,1fr)}
+  .foot-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"暴汗运动视频",
+  "url":"https://www.baohan-yundong.example/",
+  "description":"暴汗运动视频专注于高强度燃脂跟练与居家暴汗运动视频内容，提供HIIT间歇训练、塑形挑战与新手入门计划。",
+  "slogan":"用有限时间，流下最有效率的汗",
+  "knowsAbout":["暴汗运动视频","高强度间歇训练","居家燃脂跟练","无器械塑形"],
+  "sameAs":["https://www.baohan-yundong.example/"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="暴汗运动视频 首页"><span class="dot" aria-hidden="true"></span>暴汗运动视频</a>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#videos">精选视频</a>
+      <a href="#why">为何暴汗</a>
+      <a href="#plans">跟练计划</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">订阅提醒</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMobile" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav-mobile" id="navMobile" aria-label="移动端导航">
+    <a href="#videos">精选视频</a>
+    <a href="#why">为何暴汗</a>
+    <a href="#plans">跟练计划</a>
+    <a href="#faq">常见问题</a>
+    <a href="#join">订阅提醒</a>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">高强度间歇 · 居家无器械</span>
+        <h1 id="heroTitle">暴汗运动视频，让每一次跟练都<em>高效出汗</em></h1>
+        <p class="lead">我们把十五到四十分钟的暴汗运动视频拆解成可执行的节奏：热身、间歇、收操，每一步都有清晰口令与动作提示，让你在家中也能完成一场扎实的燃脂训练。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#videos">查看精选暴汗运动视频</a>
+          <a class="btn btn-ghost" href="#plans">找到适合我的计划</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1000&q=70" alt="运动者在室内跟随暴汗运动视频进行高强度间歇训练，汗湿运动衣" width="1000" height="688" loading="eager">
+      </div>
+    </div>
+    <div class="wrap hero-stats" aria-label="课程数据概览">
+      <div class="stat"><b>120+</b><span>暴汗跟练视频</span></div>
+      <div class="stat"><b>15-40</b><span>分钟单节时长</span></div>
+      <div class="stat"><b>6类</b><span>强度分层可选</span></div>
+    </div>
+  </section>
+
+  <!-- 精选视频 -->
+  <section id="videos" aria-labelledby="videosTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">VIDEO LIBRARY</span>
+        <h2 id="videosTitle">精选暴汗运动视频</h2>
+        <p>按强度与场景筛一筛，点击标签即可过滤；搜索结果会即时反馈，方便你快速锁定当日状态适配的暴汗运动视频。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="视频筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="hiit" aria-pressed="false">HIIT间歇</button>
+        <button class="chip" data-filter="dance" aria-pressed="false">运动舞蹈</button>
+        <button class="chip" data-filter="abs" aria-pressed="false">核心腹肌</button>
+        <button class="chip" data-filter="newbie" aria-pressed="false">新手入门</button>
+        <label class="search-box">
+          <span class="sr-only" style="position:absolute;left:-9999px">搜索暴汗运动视频</span>
+          <input type="search" id="searchInput" placeholder="搜索课程，如 燃脂、核心" aria-label="搜索暴汗运动视频">
+          <button type="button" id="searchClear">清空</button>
+        </label>
+        <p class="filter-hint" id="filterHint" aria-live="polite"></p>
+      </div>
+
+      <div class="grid" id="videoGrid">
+
+        <article class="card" data-cat="hiit" data-title="20分钟全身燃脂 HIIT 暴汗挑战">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1546483875-ad9014c88eba?auto=format&fit=crop&w=800&q=70" alt="20分钟全身燃脂HIIT暴汗运动视频中的跳跃动作示范" width="800" height="500" loading="lazy">
+            <span class="badge">HIIT间歇</span>
+          </div>
+          <div class="card-body">
+            <h3>20分钟全身燃脂 HIIT</h3>
+            <div class="card-meta"><span>时长 20:00</span><span>强度 ★★★★☆</span><span>无器械</span></div>
+            <p>四轮循环，每轮开合跳、深蹲跳与高抬腿交替推进，休息二十秒。节奏紧凑，是入门后最常见的暴汗运动视频选择。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false" data-count="1284" data-like>♥ <span>1284</span></button>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+              <button class="copy-btn" data-copy>复制课名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dance" data-title="30分钟运动舞蹈 心跳暴汗版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=70" alt="运动舞蹈暴汗运动视频里跟随音乐节奏的全身律动" width="800" height="500" loading="lazy">
+            <span class="badge">运动舞蹈</span>
+          </div>
+          <div class="card-body">
+            <h3>30分钟运动舞蹈·心跳版</h3>
+            <div class="card-meta"><span>时长 30:00</span><span>强度 ★★★☆☆</span><span>无需基础</span></div>
+            <p>以流行节拍驱动的连续律动，动作重复率高、记忆负担低。适合下班后放松式暴汗，边听歌边完成一节有氧课。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false" data-count="962" data-like>♥ <span>962</span></button>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+              <button class="copy-btn" data-copy>复制课名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="abs" data-title="12分钟核心腹肌 紧绷暴汗">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="核心腹肌暴汗运动视频中的平板支撑动作特写" width="800" height="500" loading="lazy">
+            <span class="badge">核心腹肌</span>
+          </div>
+          <div class="card-body">
+            <h3>12分钟核心腹肌·紧绷版</h3>
+            <div class="card-meta"><span>时长 12:00</span><span>强度 ★★★☆☆</span><span>瑜伽垫</span></div>
+            <p>平板支撑、死虫式与登山跑串联，强化躯干稳定。作为暴汗运动视频的收尾模块，与大课程叠加效果更好。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false" data-count="744" data-like>♥ <span>744</span></button>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+              <button class="copy-btn" data-copy>复制课名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="newbie" data-title="15分钟新手第一课 温和暴汗入门">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?auto=format&fit=crop&w=800&q=70" alt="新手在家跟练温和暴汗运动视频进行原地踏步训练" width="800" height="500" loading="lazy">
+            <span class="badge">新手入门</span>
+          </div>
+          <div class="card-body">
+            <h3>15分钟新手第一课</h3>
+            <div class="card-meta"><span>时长 15:00</span><span>强度 ★★☆☆☆</span><span>无跳跃</span></div>
+            <p>用多角度示范讲解落地缓冲和呼吸节奏，动作全是低冲击版本。第一次尝试暴汗运动视频，从这里开始最稳妥。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false" data-count="1533" data-like>♥ <span>1533</span></button>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+              <button class="copy-btn" data-copy>复制课名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="hiit" data-title="40分钟长时燃脂 极限暴汗挑战">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=70" alt="40分钟长时极限暴汗运动视频中的深蹲跳训练画面" width="800" height="500" loading="lazy">
+            <span class="badge">HIIT间歇</span>
+          </div>
+          <div class="card-body">
+            <h3>40分钟长时燃脂·极限版</h3>
+            <div class="card-meta"><span>时长 40:00</span><span>强度 ★★★★★</span><span>需基础</span></div>
+            <p>三段递进式强度，中段加入波比跳与弓步跳。适合有一定基础、想在周末完成一次彻底暴汗的训练者。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false" data-count="611" data-like>♥ <span>611</span></button>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+              <button class="copy-btn" data-copy>复制课名</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dance" data-title="25分钟有氧燃脂舞 节奏暴汗">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=70" alt="有氧燃脂舞暴汗运动视频中的双人跟跳节奏训练" width="800" height="500" loading="lazy">
+            <span class="badge">运动舞蹈</span>
+          </div>
+          <div class="card-body">
+            <h3>25分钟有氧燃脂舞</h3>
+            <div class="card-meta"><span>时长 25:00</span><span>强度 ★★★★☆</span><span>无需基础</span></div>
+            <p>快慢段交替编排，前段激活后段冲刺。画面右侧有动作预览窗，适合想通过暴汗运动视频打卡日常有氧的人。</p>
+            <div class="card-foot">
+              <button class="like-btn" aria-pressed="false" data-count="889" data-like>♥ <span>889</span></button>
+              <button class="fav-btn" aria-pressed="false" data-fav>☆ 收藏</button>
+              <button class="copy-btn" data-copy>复制课名</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">暂未找到匹配的暴汗运动视频，试试更换关键词或切换筛选标签。</div>
+    </div>
+  </section>
+
+  <!-- 为何暴汗 -->
+  <section class="benefits" id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">WHY SWEAT</span>
+        <h2 id="whyTitle">为什么暴汗运动视频被越来越多人收藏</h2>
+        <p>暴汗并不等于盲目加量。一套设计合理的暴汗运动视频，会把心率、动作质量与恢复节奏一起考虑进去，让每次训练都有明确的完成感。</p>
+      </div>
+      <div class="benefit-grid">
+        <div class="benefit">
+          <span class="num" aria-hidden="true">01</span>
+          <h3>时间成本可控</h3>
+          <p>单节多集中在十五到四十分钟之间，通勤前、午休后、睡前一小时都能塞进一段完整的暴汗训练，无需纠结器材搬运与场地预约。</p>
+        </div>
+        <div class="benefit">
+          <span class="num" aria-hidden="true">02</span>
+          <h3>强度分层清晰</h3>
+          <p>课程库按新手、进阶、挑战划分，动作有无跳跃版本可替换。第一次打开暴汗运动视频，也能照着低冲击方案平稳起步。</p>
+        </div>
+        <div class="benefit">
+          <span class="num" aria-hidden="true">03</span>
+          <h3>口令与呼吸同步</h3>
+          <p>画面字幕标注吸气、呼气节点，节奏倒计时清晰可见，避免为了追速度而耸肩、塌腰，把出汗过程变得更有节奏。</p>
+        </div>
+        <div class="benefit">
+          <span class="num" aria-hidden="true">04</span>
+          <h3>居家场景适配</h3>
+          <p>多数课程要求一块两米见方的空地，落地动作控制幅度，减少对楼板与邻居的影响，小户型也能安心跟练。</p>
+        </div>
+        <div class="benefit">
+          <span class="num" aria-hidden="true">05</span>
+          <h3>训练记录可追踪</h3>
+          <p>每节课标注时长、强度与目标部位，配合收藏与点赞标记，方便回看自己每周的暴汗运动视频完成量与节奏变化。</p>
+        </div>
+        <div class="benefit">
+          <span class="num" aria-hidden="true">06</span>
+          <h3>恢复提示更友好</h3>
+          <p>课程结尾统一安排三到五分钟的拉伸与呼吸调整，提醒补水与放松，让当天的暴汗运动视频训练完整收束。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 计划 -->
+  <section id="plans" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">TRAINING PLANS</span>
+        <h2 id="plansTitle">按周安排的暴汗跟练计划</h2>
+        <p>把零散的暴汗运动视频组织成一套节奏，比每天随意点开一节更容易坚持。下面四套计划按目标与时间安排，可自由组合。</p>
+      </div>
+      <div class="plan-grid">
+        <div class="plan-card">
+          <h3>新手四周</h3>
+          <ul>
+            <li>每周三次，每次 15 分钟</li>
+            <li>以低冲击暴汗入门课为主</li>
+            <li>重点建立动作记忆</li>
+          </ul>
+        </div>
+        <div class="plan-card">
+          <h3>通勤碎片</h3>
+          <ul>
+            <li>每周四次，每次 12 分钟</li>
+            <li>核心与上肢交替</li>
+            <li>对场地与噪音要求低</li>
+          </ul>
+        </div>
+        <div class="plan-card">
+          <h3>减脂冲刺</h3>
+          <ul>
+            <li>每周五次，每次 25 分钟</li>
+            <li>HIIT 与有氧舞蹈交替</li>
+            <li>需配合日常活动量记录</li>
+          </ul>
+        </div>
+        <div class="plan-card">
+          <h3>周末挑战</h3>
+          <ul>
+            <li>每周一次，每次 40 分钟</li>
+            <li>长时燃脂与核心串联</li>
+            <li>适合有基础的人群</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于暴汗运动视频的常见问题</h2>
+        <p>把训练前最容易犹豫的几个问题集中说明，帮助你在开始前把节奏、强度与安全边界想清楚。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天跟练暴汗运动视频会不会过度？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议每周安排三到五次高强度课程，其余时间以低强度有氧或拉伸为主。出汗量不是唯一标准，睡眠质量、第二天的肌肉反应与心率恢复更值得关注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有瑜伽垫可以完成吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数站立类课程只需一双防滑运动鞋与平整地面。涉及地面动作的课，可先在拼接地垫上加铺一层毛巾，注意膝盖与手腕的缓冲。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">暴汗量越大效果越好吗？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>出汗主要与体温调节和环境温度有关。跟练时更重要的是动作是否到位、心率是否处在目标区间。室温偏高时汗量会明显增加，注意及时补水与电解质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">膝盖不太适应，能挑哪类课程？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可先选择标注无跳跃的版本，配合臀桥、站姿提膝等动作。若出现关节刺痛或明显不适，应停止当次训练并咨询专业意见。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">课程需要提前准备什么？<span class="arrow" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>运动鞋、毛巾、水杯与一块约两平方米的空地即可。训练前五分钟做动态热身，结束后补充水分并完成拉伸，整节暴汗运动视频的体验会更完整。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="kicker" style="color:#ffcfa8">JOIN</span>
+          <h2 id="joinTitle">每周接收新的暴汗运动视频更新</h2>
+          <p>留下邮箱，我们会在新课程上线时提醒你。内容以课程清单与训练节奏建议为主，随时可以退订。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <input type="email" id="joinEmail" placeholder="输入你的邮箱地址" aria-label="输入邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅提醒</button>
+          <p class="cta-msg" id="joinMsg" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>暴汗运动视频</h4>
+        <p style="margin:.4rem 0 0">专注高强度燃脂跟练与居家暴汗课程，帮助运动者在有限时间内完成一场有效的训练。</p>
+      </div>
+      <div>
+        <h4>课程分类</h4>
+        <ul>
+          <li><a href="#videos">HIIT 间歇训练</a></li>
+          <li><a href="#videos">运动舞蹈</a></li>
+          <li><a href="#videos">核心腹肌</a></li>
+          <li><a href="#videos">新手入门</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#why">为何暴汗</a></li>
+          <li><a href="#plans">跟练计划</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">订阅提醒</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>训练提醒</h4>
+        <ul>
+          <li>训练前充分热身</li>
+          <li>过程中及时补水</li>
+          <li>结束后做好拉伸</li>
+          <li>不适即停并咨询专业人士</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 暴汗运动视频 · 保留所有权利</span>
+      <span>内容仅供健身参考，请结合自身状况合理安排运动</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navMobile=document.getElementById('navMobile');
+  navToggle.addEventListener('click',function(){
+    var open=navToggle.getAttribute('aria-expanded')==='true';
+    navToggle.setAttribute('aria-expanded',String(!open));
+    navMobile.classList.toggle('open',!open);
+  });
+  navMobile.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      navToggle.setAttribute('aria-expanded','false');
+      navMobile.classList.remove('open');
+    });
+  });
+
+  // Toast 提示
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1900);
+  }
+
+  // 筛选与搜索
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#videoGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var searchClear=document.getElementById('searchClear');
+  var filterHint=document.getElementById('filterHint');
+  var emptyState=document.getElementById('emptyState');
+  var activeCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var title=(card.getAttribute('data-title')||'').toLowerCase();
+      var text=card.textContent.toLowerCase();
+      var catOK=(activeCat==='all')||(cat===activeCat);
+      var qOK=(!q)||title.indexOf(q)>-1||text.indexOf(q)>-1;
+      var show=catOK&&qOK;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyState.classList.toggle('show',visible===0);
+    filterHint.textContent='当前显示 '+visible+' 个暴汗运动视频'+(q?'，关键词：“'+searchInput.value.trim()+'”':'');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-pressed','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeCat=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchClear.addEventListener('click',function(){
+    searchInput.value='';
+    applyFilter();
+    searchInput.focus();
+  });
+  applyFilter();
+
+  // 点赞
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var num=btn.querySelector('span');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        num.textContent=String(base);
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        num.textContent=String(base+1);
+        showToast('已点赞，这份暴汗热情收到了');
+      }
+    });
+  });
+
+  // 收藏切换
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var pressed=btn.getAttribute('aria-pressed')==='true';
+      btn.setAttribute('aria-pressed',String(!pressed));
+      btn.textContent=pressed?'☆ 收藏':'★ 已收藏';
+      showToast(pressed?'已取消收藏':'已加入收藏，可在计划中回看');
+    });
+  });
+
+  // 复制课名
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.card');
+      var title=card.getAttribute('data-title')||'暴汗运动视频';
+      var done=function(){showToast('已复制：'+title);};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title).then(done).catch(function(){showToast('复制失败，请手动选择文本');});
+      }else{
+        try{
+          var ta=document.createElement('textarea');
+          ta.value=title;document.body.appendChild(ta);ta.select();
+          document.execCommand('copy');document.body.removeChild(ta);done();
+        }catch(e){showToast('复制失败，请手动选择文本');}
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var expanded=btn.getAttribute('aria-expanded')==='true';
+      var panel=btn.nextElementSibling;
+      btn.setAttribute('aria-expanded',String(!expanded));
+      panel.classList.toggle('open',!expanded);
+    });
+  });
+
+  // 订阅表单
+  var joinForm=document.getElementById('joinForm');
+  var joinEmail=document.getElementById('joinEmail');
+  var joinMsg=document.getElementById('joinMsg');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(joinEmail.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      joinMsg.textContent='请填写有效的邮箱地址，格式类似 name@example.com';
+      joinEmail.focus();
+      return;
+    }
+    joinMsg.textContent='订阅成功，新一期暴汗运动视频上线时会通知你。';
+    joinEmail.value='';
+    showToast('订阅成功');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
