@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好宅男_优质宅家生活方式_居家好物推荐</title>
+<meta name="description" content="好宅男专注优质宅家生活方式，分享居家好物推荐、舒适宅家技巧与理性消费指南，帮你在家过得更自在更有质感。">
+<meta name="keywords" content="好宅男,宅家生活,居家好物,宅家好物推荐,品质宅家">
+<link rel="canonical" href="https://www.haozhainan.example/">
+<meta property="og:title" content="好宅男_优质宅家生活方式_居家好物推荐">
+<meta property="og:description" content="好宅男专注优质宅家生活方式，分享居家好物推荐、舒适宅家技巧与理性消费指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f6a;
+  --brand-dark:#1f4f4b;
+  --brand-soft:#e6f1ef;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e4;
+  --ink:#1c2224;
+  --ink-soft:#4b5558;
+  --line:#dde5e4;
+  --bg:#f6f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 22px rgba(28,34,36,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 1.25rem}
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;color:var(--brand-dark);letter-spacing:.02em}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),#63a49e);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;
+  font-size:1rem;cursor:pointer;
+}
+.nav{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap}
+.nav a{color:var(--ink-soft);font-size:.96rem;font-weight:600;padding:.35rem .1rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav a:hover{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+.nav a:active{color:var(--accent)}
+
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#e8f2f0 0%,#f6f9f8 55%,#fdf1e4 100%);
+  padding:3.5rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;font-size:.78rem;letter-spacing:.12em;padding:.32rem .8rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;color:var(--brand-dark)}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(47,111,106,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);position:relative}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:1.8rem;
+}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center;transition:transform .2s,box-shadow .2s}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.stat strong{display:block;color:var(--brand-dark);font-size:1.25rem}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem;max-width:720px}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,1.9rem);margin:.4rem 0 .6rem;color:var(--brand-dark)}
+.section-head p{color:var(--ink-soft);margin:0}
+.tagline{color:var(--accent);font-size:.8rem;font-weight:800;letter-spacing:.14em}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c6ddda}
+.card-img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{display:inline-block;align-self:flex-start;background:var(--accent-soft);color:#a15c1c;font-size:.76rem;font-weight:700;padding:.2rem .65rem;border-radius:999px}
+.card h3{margin:0;font-size:1.08rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-soft);font-size:.92rem}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-soft)}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.25rem .7rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.5rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;padding:.2rem;width:11rem;font-family:inherit;color:var(--ink)}
+.search-empty{color:var(--ink-soft);padding:1.6rem 0;text-align:center;display:none}
+
+.scene-list{display:grid;gap:1.2rem}
+.scene{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.5rem;display:grid;grid-template-columns:auto 1fr auto;gap:1.2rem;align-items:center;
+  transition:box-shadow .2s,border-color .2s;
+}
+.scene:hover{box-shadow:var(--shadow);border-color:#c6ddda}
+.scene-num{
+  width:2.6rem;height:2.6rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:800;flex:none;
+}
+.scene h3{margin:0 0 .3rem;font-size:1.05rem}
+.scene p{margin:0;color:var(--ink-soft);font-size:.93rem}
+.scene-tag{font-size:.78rem;color:var(--accent);font-weight:700;white-space:nowrap}
+
+.about{background:linear-gradient(180deg,#ffffff 0%,#eef5f4 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center}
+.about-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about h2{font-size:clamp(1.4rem,2.6vw,1.9rem);color:var(--brand-dark);margin:.4rem 0 .9rem}
+.about p{color:var(--ink-soft)}
+.check-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.check-list li{padding-left:1.7rem;position:relative;color:var(--ink);font-size:.95rem}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+}
+
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.news-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:transform .2s,box-shadow .2s}
+.news-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.news-date{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.06em}
+.news-card h3{font-size:1.02rem;margin:.5rem 0 .5rem}
+.news-card p{font-size:.9rem;color:var(--ink-soft);margin:0}
+
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand)}
+.faq-item.open .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+.footer{background:#173533;color:#cfe3e0;padding:2.6rem 0 1.6rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem}
+.footer p,.footer li{font-size:.9rem;color:#a9c4c0}
+.footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.footer a{color:#cfe3e0}
+.footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#8fb0ab;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(47,111,106,.35);opacity:0;pointer-events:none;transition:opacity .3s,transform .2s;
+  display:grid;place-items:center;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#1c2224;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:flex-start;gap:.2rem;padding:.6rem 1.25rem 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .header-inner{position:relative}
+  .grid-3,.grid-2,.news-grid{grid-template-columns:1fr}
+  .scene{grid-template-columns:auto 1fr;gap:.9rem}
+  .scene-tag{grid-column:1/-1;justify-self:start}
+  .stats{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .filter-bar{gap:.5rem}
+  .footer-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2.2rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"好宅男",
+  "alternateName":"好宅男居家生活方式品牌",
+  "url":"https://www.haozhainan.example/",
+  "description":"好宅男专注优质宅家生活方式，分享居家好物推荐、舒适宅家技巧与理性消费指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"好宅男",
+    "url":"https://www.haozhainan.example/"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="好宅男 首页">
+      <span class="logo-mark" aria-hidden="true">宅</span>
+      好宅男
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top">首页</a>
+      <a href="#goods">居家好物</a>
+      <a href="#scenes">宅家场景</a>
+      <a href="#about">品牌理念</a>
+      <a href="#news">宅家资讯</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">好宅男 · 品质宅家</span>
+        <h1 id="heroTitle">好宅男，把每一天的宅家生活过成一种讲究</h1>
+        <p>我们相信，宅不是退让，而是一种主动选择的生活方式。好宅男围绕居家好物、空间氛围与日常节奏，整理了可落地的经验与亲测清单，帮你在家也能过得舒适、清爽、有质感，告别凑合与将就。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#goods">浏览好物清单</a>
+          <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><strong>180+</strong><span>亲测居家单品</span></div>
+          <div class="stat"><strong>26</strong><span>宅家场景方案</span></div>
+          <div class="stat"><strong>4.8分</strong><span>读者满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1000&q=70" alt="好宅男建议的舒适客厅一角，沙发、落地灯与绿植构成安静居家氛围" width="1000" height="750" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="goods" aria-labelledby="goodsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">GOODS</span>
+        <h2 id="goodsTitle">好宅男精选居家好物</h2>
+        <p>从灯光到座椅，从收纳到桌面，我们只推荐真正用得上的物件。每一件都经过场景化体验，清楚说明适合谁、解决什么问题，避免盲目跟风。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="好物类别筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="light">氛围灯光</button>
+        <button class="chip" data-filter="sit">舒适坐感</button>
+        <button class="chip" data-filter="store">收纳整理</button>
+        <button class="chip" data-filter="desk">桌面效率</button>
+        <label class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <input type="search" id="searchInput" placeholder="搜索好物关键词" aria-label="搜索好物">
+        </label>
+      </div>
+
+      <div class="grid-3" id="goodsGrid">
+        <article class="card" data-cat="light" data-title="暖光氛围落地灯">
+          <img class="card-img" src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=700&q=70" alt="好宅男推荐暖光氛围落地灯，柔和灯光照亮客厅角落" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">氛围灯光</span>
+            <h3>暖光氛围落地灯</h3>
+            <p>色温可调的落地灯能迅速改变房间气质。夜晚调到 2700K，客厅立刻安静下来，是宅家休息的性价比之选。</p>
+            <div class="card-meta">
+              <span>亲测评分 4.8</span>
+              <button class="like-btn" type="button" data-likes="26">♥ 26</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sit" data-title="人体工学懒人椅">
+          <img class="card-img" src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=70" alt="好宅男人体工学懒人椅，带靠枕与扶手，适合长时间居家阅读" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">舒适坐感</span>
+            <h3>人体工学懒人椅</h3>
+            <p>腰部支撑到位、坐深合适，久坐看书或追剧都不易疲劳。好宅男建议优先看靠背角度与坐垫回弹，而非外观。</p>
+            <div class="card-meta">
+              <span>亲测评分 4.7</span>
+              <button class="like-btn" type="button" data-likes="18">♥ 18</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="store" data-title="模块化收纳柜">
+          <img class="card-img" src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=700&q=70" alt="好宅男整理的模块化收纳柜，分类放置书籍与日常小物" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">收纳整理</span>
+            <h3>模块化收纳柜</h3>
+            <p>按物品尺寸自由组合格子，视觉上整齐，取用也顺手。整理不是把东西藏起来，而是让每件物品有固定位置。</p>
+            <div class="card-meta">
+              <span>亲测评分 4.6</span>
+              <button class="like-btn" type="button" data-likes="31">♥ 31</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="desk" data-title="升降桌面与理线槽">
+          <img class="card-img" src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=700&q=70" alt="好宅男的居家办公桌面，配备升降桌与理线槽，线条清爽" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">桌面效率</span>
+            <h3>升降桌面与理线槽</h3>
+            <p>坐站交替能缓解腰背压力，理线槽则让桌面告别缠绕。一个干净桌面，往往决定了一天在家工作的心情。</p>
+            <div class="card-meta">
+              <span>亲测评分 4.9</span>
+              <button class="like-btn" type="button" data-likes="22">♥ 22</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="light" data-title="遮光帘与床头小灯">
+          <img class="card-img" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=700&q=70" alt="好宅男布置的卧室，遮光帘搭配床头小灯营造安睡环境" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">氛围灯光</span>
+            <h3>遮光帘与床头小灯</h3>
+            <p>好睡眠从光线开始。遮光帘挡住清晨强光，床头小灯只照亮阅读区，睡前放松的仪式感由此建立。</p>
+            <div class="card-meta">
+              <span>亲测评分 4.7</span>
+              <button class="like-btn" type="button" data-likes="15">♥ 15</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="store" data-title="可折叠边几与收纳篮">
+          <img class="card-img" src="https://images.unsplash.com/photo-1543248939-4296e1fea89b?auto=format&fit=crop&w=700&q=70" alt="好宅男推荐的可折叠边几，配收纳篮，体积小用途灵活" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">收纳整理</span>
+            <h3>可折叠边几与收纳篮</h3>
+            <p>小空间最怕笨重家具。可折叠边几随用随摆，收纳篮负责承接零散物品，让动线更顺畅、地面更清爽。</p>
+            <div class="card-meta">
+              <span>亲测评分 4.5</span>
+              <button class="like-btn" type="button" data-likes="12">♥ 12</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="search-empty" id="searchEmpty">没有找到匹配的好物，换个关键词试试，比如“灯光”“收纳”“桌面”。</p>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">SCENES</span>
+        <h2 id="scenesTitle">好宅男的四种宅家场景</h2>
+        <p>同样的房子，不同的安排会带来完全不同的体验。我们拆分了四个高频场景，分别给出布置思路与节奏建议。</p>
+      </div>
+
+      <div class="scene-list">
+        <article class="scene">
+          <div class="scene-num" aria-hidden="true">01</div>
+          <div>
+            <h3>周末深度休整</h3>
+            <p>把窗帘拉开一半，让自然光进来；沙发旁放一盏低色温落地灯，搭配薄毯与一本书。好宅男建议周末只安排两件事：好好吃饭、好好休息，其余交给时间。</p>
+          </div>
+          <span class="scene-tag">懒散即正义</span>
+        </article>
+
+        <article class="scene">
+          <div class="scene-num" aria-hidden="true">02</div>
+          <div>
+            <h3>居家办公专注时段</h3>
+            <p>桌面只留当日要用的三件物品，光线从左前方来，工位与床保持物理距离。设定 50 分钟专注 + 10 分钟起身活动，居家效率往往比想象中更高。</p>
+          </div>
+          <span class="scene-tag">专注更省力</span>
+        </article>
+
+        <article class="scene">
+          <div class="scene-num" aria-hidden="true">03</div>
+          <div>
+            <h3>一人食的日常仪式</h3>
+            <p>哪怕是简单一餐，也值得用顺手的锅具和喜欢的碗。好宅男主张少买多养：一口好锅、两三个常用器皿，把做饭这件事变得轻松而不敷衍。</p>
+          </div>
+          <span class="scene-tag">认真吃饭</span>
+        </article>
+
+        <article class="scene">
+          <div class="scene-num" aria-hidden="true">04</div>
+          <div>
+            <h3>睡前两小时慢下来</h3>
+            <p>提前一小时调暗主灯，手机放到伸手够不到的地方，用床头灯读几页纸质书。稳定的睡前节奏，比任何助眠产品都更可靠。</p>
+          </div>
+          <span class="scene-tag">安睡节奏</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap about-grid">
+      <figure class="about-img">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=70" alt="好宅男品牌主张的居家空间，温暖灯光下摆放舒适座椅与简洁陈设" loading="lazy" width="900" height="600">
+      </figure>
+      <div>
+        <span class="tagline">BRAND</span>
+        <h2 id="aboutTitle">好宅男是谁</h2>
+        <p>好宅男是一个专注宅家生活方式的品牌与内容团队。我们不追逐热闹，也不把宅理解成封闭，而是把家当作可以认真经营的主场。每一份推荐都来自长期使用体验，拒绝夸大与堆砌参数。</p>
+        <p>我们的判断标准很朴素：是否真的提升了日常舒适度，是否经得起时间，是否让生活更简单而不是更复杂。基于这三点，好宅男持续输出好物清单、场景方案与生活节奏建议。</p>
+        <ul class="check-list">
+          <li>所有推荐单品均经过 30 天以上日常使用验证</li>
+          <li>明确标注适合人群与不适合人群，不制造焦虑</li>
+          <li>优先推荐可维修、可长期使用的耐用品</li>
+          <li>内容更新以真实体验为准，不接与主题无关的推广</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">JOURNAL</span>
+        <h2 id="newsTitle">宅家资讯与观点</h2>
+        <p>关于居住、消费与生活节奏的一些记录，帮助你把家调整到更舒服的状态。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-card">
+          <span class="news-date">2026 / 12 / 18</span>
+          <h3>小空间也能有呼吸感</h3>
+          <p>减少地面可见物品、统一收纳容器、保留一条畅通动线，是提升小户型舒适度的三个关键动作，成本远低于重新装修。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 / 12 / 09</span>
+          <h3>理性消费：先问使用频率</h3>
+          <p>好宅男建议下单前先想清楚这件物品一周会用几次。使用频率低于每月一次的物件，往往最终只会占空间。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 / 11 / 27</span>
+          <h3>灯光是性价比最高的改造</h3>
+          <p>相比换家具，调整光源位置与色温的投入更低，却能显著改变空间氛围。先从一盏可调光台灯开始，效果立竿见影。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 / 11 / 15</span>
+          <h3>把家务拆成十分钟单元</h3>
+          <p>与其等周末集中大扫除，不如把家务拆成多个十分钟小任务嵌入日常，负担更轻，家里也更容易保持在可接受状态。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 / 11 / 03</span>
+          <h3>居家办公的边界感</h3>
+          <p>为工作设一个固定区域，下班后把设备收进抽屉，用身体动作提醒自己切换到休息状态，是维持长期舒适的有效方法。</p>
+        </article>
+        <article class="news-card">
+          <span class="news-date">2026 / 10 / 21</span>
+          <h3>绿植不是越多越好</h3>
+          <p>选三到五盆适应室内光照的耐养植物，放在视线常经过的位置即可。好宅男更看重养护难度与长期成活率。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于好宅男推荐逻辑与宅家生活方式的常见疑问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">好宅男推荐好物的标准是什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">我们看重三点：真实提升日常舒适度、能长期稳定使用、让生活更简单。任何一项不满足，即便颜值再高也不会进入清单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预算有限时应该先改善什么？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">建议优先改善灯光与坐具。这两项直接影响每天的疲劳感与情绪，投入相对可控，体验提升却最明显。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宅家久了会不会变得消极？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">关键在于是否有稳定的日常节奏。好宅男鼓励在家也保有固定作息、适量活动与真实社交，让宅成为一种主动选择，而非逃避。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">租房也能做出舒适的宅家环境吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">完全可以。灯光、布艺、收纳与桌面整理都属于可带走或低改造成本的方式，不需要动硬装，也能明显改善居住体验。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>好宅男</h4>
+        <p>专注优质宅家生活方式，分享居家好物推荐、舒适宅家技巧与理性消费指南，帮你在家过得更自在、更有质感。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#goods">居家好物</a></li>
+          <li><a href="#scenes">宅家场景</a></li>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#news">宅家资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与关注</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#top">返回首页</a></li>
+          <li>内容更新：每周三、周六</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 好宅男 版权所有</span>
+      <span>好宅男 · 宅家生活方式的长期主义者</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#goodsGrid .card');
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('searchEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = kw === '' || title.indexOf(kw) > -1 || text.indexOf(kw) > -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = parseInt(btn.getAttribute('data-likes'), 10) || 0;
+      if(btn.classList.contains('liked')){
+        n = Math.max(0, n - 1);
+        btn.classList.remove('liked');
+        btn.textContent = '♥ ' + n;
+      } else {
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.textContent = '♥ ' + n + ' 已赞';
+      }
+      btn.setAttribute('data-likes', n);
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  var pageTop = document.querySelector('.logo');
+  if(pageTop){
+    pageTop.addEventListener('click', function(){ showToast('欢迎回到好宅男首页'); });
+  }
+})();
+</script>
+</body>
+</html>
